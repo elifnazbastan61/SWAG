@@ -1,0 +1,278 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>OEM Sistemler | SWAG Bilgisayar</title>
+<meta name="description" content="İşletmeler ve sistem kurucuları için OEM ofis, oyun, kiosk ve iş istasyonu çözümleri. Toplu alımda özel fiyat.">
+<meta name="theme-color" content="#292929">
+<link rel="icon" href="../img/favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="../fonts/fonts.css">
+<link rel="stylesheet" href="../css/style.css">
+</head>
+<body data-r="../" data-page="oem" class="">
+<a class="skip" href="#main">İçeriğe geç</a>
+<div class="topbar">
+  <div class="wrap topbar-in">
+    <div class="topbar-left">
+      <span><svg class="ico " width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2.8 6.2h10.6v9.6H2.8zM13.4 9.4h4l3 3.2v3.2h-7z"/><circle cx="6.6" cy="18" r="1.6"/><circle cx="17.4" cy="18" r="1.6"/></svg> 1.500 TL üzeri ücretsiz kargo</span>
+      <span><svg class="ico " width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3.2 19 6v5.6c0 4.4-3 7.6-7 9.2-4-1.6-7-4.8-7-9.2V6l7-2.8Z"/><path d="m8.8 12.2 2.2 2.2 4.4-4.6"/></svg> 2 yıl garanti</span>
+      <span class="hide-s"><svg class="ico " width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="8.6"/><path d="M12 7.2V12l3.2 2"/></svg> 48 saat içinde kargo</span>
+    </div>
+    <div class="topbar-right">
+      <a href="tel:+903125550123"><svg class="ico " width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6.4 3.6 9 3l2.2 4.6-2 1.6a12 12 0 0 0 5.6 5.6l1.6-2 4.6 2.2-.6 2.6c-.3 1.3-1.4 2.2-2.8 2.2A15.2 15.2 0 0 1 4.2 6.4c0-1.4.9-2.5 2.2-2.8Z"/></svg> 0312 555 01 23</a>
+      <a class="hide-s" href="mailto:destek@swagbilgisayar.com"><svg class="ico " width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="1.6"/><path d="m3.6 6 8.4 6.6L20.4 6"/></svg> destek@swagbilgisayar.com</a>
+    </div>
+  </div>
+</div>
+<header class="header" id="header">
+  <div class="wrap header-in">
+    <a class="brand" href="../index.html" aria-label="SWAG Bilgisayar ana sayfa">
+      <span class="brand-mark">SWAG<span>/</span></span>
+      <span class="brand-sub">BİLGİSAYAR<small>Doğru bilgisayar, doğru fiyat.</small></span>
+    </a>
+    <nav class="nav" aria-label="Ana menü"><a href="../bilgisayarlar/index.html">Bilgisayarlar</a><a href="../parcalar/index.html">Parçalar</a><a href="../sistem-topla/index.html">Sistem Topla</a><a href="../oem-sistemler/index.html" class="on">OEM Sistemler</a><a href="../kampanyalar/index.html">Kampanyalar<span class="hot"></span></a><a href="../iletisim/index.html">İletişim</a></nav>
+    <div class="head-tools">
+      <form class="search" role="search" action="../arama/index.html" autocomplete="off">
+        <input type="search" name="q" id="searchInput" placeholder="Ürün, parça ara…" aria-label="Ürün ara">
+        <button type="submit" aria-label="Ara"><svg class="ico " width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20.5 20.5-4.2-4.2"/></svg></button>
+        <div class="suggest" id="suggest" hidden></div>
+      </form>
+      <button class="tool" id="accountBtn" aria-label="Hesabım"><svg class="ico " width="21" height="21" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="8" r="3.6"/><path d="M4.8 20c.8-3.7 3.7-5.5 7.2-5.5s6.4 1.8 7.2 5.5"/></svg><span class="tool-txt" id="accountTxt">Giriş</span></button>
+      <button class="tool cart-btn" id="cartBtn" aria-label="Sepeti aç"><svg class="ico " width="21" height="21" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2.5 3.5h2.3l2.6 11.6h11.2l2-8.2H6.1"/><circle cx="9.4" cy="19.5" r="1.5"/><circle cx="17.9" cy="19.5" r="1.5"/></svg><span class="cart-count" id="cartCount">0</span></button>
+      <button class="menu-btn" id="menuBtn" aria-label="Menüyü aç" aria-expanded="false"><svg class="ico " width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3.5 6.5h17M3.5 12h17M3.5 17.5h17"/></svg></button>
+    </div>
+  </div>
+  <div class="mobile-nav" id="mobileNav">
+    <div class="mobile-nav-head"><span>MENÜ</span><button id="menuClose" aria-label="Kapat"><svg class="ico " width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 6l12 12M18 6 6 18"/></svg></button></div>
+    <a href="../bilgisayarlar/index.html">Bilgisayarlar</a><a href="../parcalar/index.html">Parçalar</a><a href="../sistem-topla/index.html">Sistem Topla</a><a href="../oem-sistemler/index.html">OEM Sistemler</a><a href="../kampanyalar/index.html">Kampanyalar</a><a href="../iletisim/index.html">İletişim</a>
+    <div class="mobile-nav-foot">
+      <a class="btn btn-red" href="../sistem-topla/index.html">Sistemini topla <svg class="ico " width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4.5 12h15M13.5 6l6 6-6 6"/></svg></a>
+      <p>0312 555 01 23 · destek@swagbilgisayar.com</p>
+    </div>
+  </div>
+</header>
+<div class="ticker" aria-hidden="true"><div class="ticker-track">
+  <span>Ücretsiz montaj</span><i></i><span>2 yıl garanti</span><i></i><span>1.500 TL üzeri ücretsiz kargo</span><i></i><span>48 saat içinde kargo</span><i></i><span>12 taksit imkânı</span><i></i><span>Türkiye'nin her yerine teslimat</span><i></i>
+  <span>Ücretsiz montaj</span><i></i><span>2 yıl garanti</span><i></i><span>1.500 TL üzeri ücretsiz kargo</span><i></i><span>48 saat içinde kargo</span><i></i><span>12 taksit imkânı</span><i></i><span>Türkiye'nin her yerine teslimat</span><i></i>
+</div></div>
+<main id="main">
+
+<section class="phero ">
+  <div class="phero-lines"></div>
+  <div class="wrap phero-in">
+    <div class="phero-copy">
+      <nav class="crumbs" aria-label="Konum"><a href="../index.html">Ana sayfa</a><span>/</span><b>OEM Sistemler</b></nav>
+      <span class="kicker light"><i></i>TOPLU ALIM</span>
+      <h1>OEM Sistemler</h1>
+      <p>Markasız kutu, markalı performans. İşletmeler, internet kafeler ve sistem kurucuları için maliyet odaklı çözümler.</p>
+      <div class="phero-meta"><span>4 hazır çözüm</span><span>10+ adet özel fiyat</span><span>3 yıl garanti seçeneği</span></div>
+    </div>
+    <div class="phero-art"><div class="phero-disc"></div><span class="phero-word">SWAG</span><img src="../img/cut/ad-mini.png" alt=""></div>
+  </div>
+</section>
+<section class="section oem-intro">
+  <div class="wrap">
+    <div class="oem-copy">
+      <div class="sec-head">
+  <div><span class="kicker"><i></i>01 — OEM NEDİR?</span><h2>Aynı donanım, daha akıllı maliyet</h2></div>
+  
+</div>
+      <p class="sec-sub">OEM (Original Equipment Manufacturer), bir ürünün başka bir marka adına üretilmiş hâlidir. Aynı bileşenler, sade ambalaj ve toplu alım avantajıyla daha düşük maliyet sunar.</p>
+      <div class="oem-values">
+        <div><span><svg class="ico " width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3.2 7.4 12 3l8.8 4.4v9.2L12 21l-8.8-4.4V7.4Z"/><path d="M3.2 7.4 12 12l8.8-4.6M12 12v9"/></svg></span><b>Toplu alım avantajı</b><p>10 adet ve üzeri siparişlerde kademeli indirim.</p></div>
+        <div><span><svg class="ico " width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3.2 19 6v5.6c0 4.4-3 7.6-7 9.2-4-1.6-7-4.8-7-9.2V6l7-2.8Z"/><path d="m8.8 12.2 2.2 2.2 4.4-4.6"/></svg></span><b>3 yıl garanti seçeneği</b><p>Kurumsal kullanım için uzatılmış garanti.</p></div>
+        <div><span><svg class="ico " width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M13.5 2.8 5 13.4h5.6l-1.1 7.8 8.5-10.6h-5.6l1.1-7.8Z"/></svg></span><b>Hazır kurulum</b><p>Görsel kimliğine göre imaj ve BIOS hazırlığı.</p></div>
+      </div>
+    </div>
+    <div class="oem-grid"><article class="pcard" data-id="13" data-cat="ofis" data-type="oem" data-slot="" data-price="11900" data-new="0">
+  <div class="pmedia">
+    <button class="pimg" data-quick="13" aria-label="OEM Ofis Sistemi O1 ürününü incele"><img src="../img/products/oem-ofis.jpg" alt="OEM Ofis Sistemi O1" loading="lazy"></button>
+    <span class="pbadge">OEM sistem</span>
+    <button class="fav" data-fav="13" aria-label="Favorilere ekle" aria-pressed="false"><svg class="ico " width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 20.3S4.6 15.9 4.6 10.6A4.1 4.1 0 0 1 12 7.6a4.1 4.1 0 0 1 7.4 3c0 5.3-7.4 9.7-7.4 9.7Z"/></svg></button>
+    <button class="pquick" data-quick="13">Hızlı bak <svg class="ico " width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4.5 12h15M13.5 6l6 6-6 6"/></svg></button>
+  </div>
+  <div class="pbody">
+    <span class="pbrand">SWAG <i></i> OEM</span>
+    <h3><button data-quick="13">OEM Ofis Sistemi O1</button></h3>
+    <ul class="pspecs"><li>Core i3-12100 · 8 GB</li><li>256 GB NVMe</li><li>Markasız sade kasa</li></ul>
+    <div class="prate"><span class="stars"><span class="st on">★</span><span class="st on">★</span><span class="st on">★</span><span class="st on">★</span><span class="st on">★</span></span><span class="prate-n">4.6 <em>(45)</em></span></div>
+    <div class="pfoot">
+      <div class="pprice"><b>11.900 TL</b></div>
+      <button class="padd" data-add="13" aria-label="Sepete ekle"><svg class="ico " width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2.5 3.5h2.3l2.6 11.6h11.2l2-8.2H6.1"/><circle cx="9.4" cy="19.5" r="1.5"/><circle cx="17.9" cy="19.5" r="1.5"/></svg><span>Ekle</span></button>
+    </div>
+    
+  </div>
+</article><article class="pcard" data-id="14" data-cat="oyun" data-type="oem" data-slot="" data-price="27500" data-new="0">
+  <div class="pmedia">
+    <button class="pimg" data-quick="14" aria-label="OEM Oyun Paketi G1 ürününü incele"><img src="../img/products/oem-oyun.jpg" alt="OEM Oyun Paketi G1" loading="lazy"></button>
+    <span class="pbadge">OEM sistem</span>
+    <button class="fav" data-fav="14" aria-label="Favorilere ekle" aria-pressed="false"><svg class="ico " width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 20.3S4.6 15.9 4.6 10.6A4.1 4.1 0 0 1 12 7.6a4.1 4.1 0 0 1 7.4 3c0 5.3-7.4 9.7-7.4 9.7Z"/></svg></button>
+    <button class="pquick" data-quick="14">Hızlı bak <svg class="ico " width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4.5 12h15M13.5 6l6 6-6 6"/></svg></button>
+  </div>
+  <div class="pbody">
+    <span class="pbrand">SWAG <i></i> OEM</span>
+    <h3><button data-quick="14">OEM Oyun Paketi G1</button></h3>
+    <ul class="pspecs"><li>Ryzen 5 5600 · RTX 3060</li><li>16 GB RAM · 1 TB NVMe</li><li>RGB fanlı mesh kasa</li></ul>
+    <div class="prate"><span class="stars"><span class="st on">★</span><span class="st on">★</span><span class="st on">★</span><span class="st on">★</span><span class="st on">★</span></span><span class="prate-n">4.7 <em>(52)</em></span></div>
+    <div class="pfoot">
+      <div class="pprice"><b>27.500 TL</b></div>
+      <button class="padd" data-add="14" aria-label="Sepete ekle"><svg class="ico " width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2.5 3.5h2.3l2.6 11.6h11.2l2-8.2H6.1"/><circle cx="9.4" cy="19.5" r="1.5"/><circle cx="17.9" cy="19.5" r="1.5"/></svg><span>Ekle</span></button>
+    </div>
+    
+  </div>
+</article><article class="pcard" data-id="15" data-cat="ofis" data-type="oem" data-slot="" data-price="9900" data-new="0">
+  <div class="pmedia">
+    <button class="pimg" data-quick="15" aria-label="OEM Kiosk Mini K1 ürününü incele"><img src="../img/products/oem-kiosk.jpg" alt="OEM Kiosk Mini K1" loading="lazy"></button>
+    <span class="pbadge">OEM sistem</span>
+    <button class="fav" data-fav="15" aria-label="Favorilere ekle" aria-pressed="false"><svg class="ico " width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 20.3S4.6 15.9 4.6 10.6A4.1 4.1 0 0 1 12 7.6a4.1 4.1 0 0 1 7.4 3c0 5.3-7.4 9.7-7.4 9.7Z"/></svg></button>
+    <button class="pquick" data-quick="15">Hızlı bak <svg class="ico " width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4.5 12h15M13.5 6l6 6-6 6"/></svg></button>
+  </div>
+  <div class="pbody">
+    <span class="pbrand">SWAG <i></i> OEM</span>
+    <h3><button data-quick="15">OEM Kiosk Mini K1</button></h3>
+    <ul class="pspecs"><li>Ryzen 5 5600G · 8 GB</li><li>256 GB NVMe</li><li>VESA montaj · 24/7 çalışma</li></ul>
+    <div class="prate"><span class="stars"><span class="st on">★</span><span class="st on">★</span><span class="st on">★</span><span class="st on">★</span><span class="st ">★</span></span><span class="prate-n">4.4 <em>(18)</em></span></div>
+    <div class="pfoot">
+      <div class="pprice"><b>9.900 TL</b></div>
+      <button class="padd" data-add="15" aria-label="Sepete ekle"><svg class="ico " width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2.5 3.5h2.3l2.6 11.6h11.2l2-8.2H6.1"/><circle cx="9.4" cy="19.5" r="1.5"/><circle cx="17.9" cy="19.5" r="1.5"/></svg><span>Ekle</span></button>
+    </div>
+    
+  </div>
+</article><article class="pcard" data-id="16" data-cat="tasarim" data-type="oem" data-slot="" data-price="34900" data-new="0">
+  <div class="pmedia">
+    <button class="pimg" data-quick="16" aria-label="OEM İş İstasyonu W1 ürününü incele"><img src="../img/products/oem-workstation.jpg" alt="OEM İş İstasyonu W1" loading="lazy"></button>
+    <span class="pbadge">OEM sistem</span>
+    <button class="fav" data-fav="16" aria-label="Favorilere ekle" aria-pressed="false"><svg class="ico " width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 20.3S4.6 15.9 4.6 10.6A4.1 4.1 0 0 1 12 7.6a4.1 4.1 0 0 1 7.4 3c0 5.3-7.4 9.7-7.4 9.7Z"/></svg></button>
+    <button class="pquick" data-quick="16">Hızlı bak <svg class="ico " width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4.5 12h15M13.5 6l6 6-6 6"/></svg></button>
+  </div>
+  <div class="pbody">
+    <span class="pbrand">SWAG <i></i> OEM</span>
+    <h3><button data-quick="16">OEM İş İstasyonu W1</button></h3>
+    <ul class="pspecs"><li>Core i7-13700 · 32 GB</li><li>1 TB NVMe · RTX 3060</li><li>4 yıl garanti seçeneği</li></ul>
+    <div class="prate"><span class="stars"><span class="st on">★</span><span class="st on">★</span><span class="st on">★</span><span class="st on">★</span><span class="st on">★</span></span><span class="prate-n">4.6 <em>(9)</em></span></div>
+    <div class="pfoot">
+      <div class="pprice"><b>34.900 TL</b></div>
+      <button class="padd" data-add="16" aria-label="Sepete ekle"><svg class="ico " width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2.5 3.5h2.3l2.6 11.6h11.2l2-8.2H6.1"/><circle cx="9.4" cy="19.5" r="1.5"/><circle cx="17.9" cy="19.5" r="1.5"/></svg><span>Ekle</span></button>
+    </div>
+    
+  </div>
+</article></div>
+  </div>
+</section>
+<section class="section section-table">
+  <div class="wrap">
+    <div class="sec-head">
+  <div><span class="kicker"><i></i>02 — KARŞILAŞTIR</span><h2>Hangi OEM sistemi sana uygun?</h2></div>
+  
+</div>
+    <div class="table-wrap">
+      <table class="cmp">
+        <thead><tr><th>Model</th><th>İşlemci</th><th>Bellek</th><th>Depolama</th><th>Ekran kartı</th><th>Kullanım</th><th>Fiyat</th><th></th></tr></thead>
+        <tbody>
+          <tr><td><b>O1</b> OEM Ofis</td><td>i3-12100</td><td>8 GB</td><td>256 GB NVMe</td><td>Dahili</td><td>Ofis / okul</td><td><b>11.900 TL</b></td><td><button class="btn btn-sm" data-add="13">Sepete ekle</button></td></tr>
+          <tr><td><b>G1</b> OEM Oyun</td><td>Ryzen 5 5600</td><td>16 GB</td><td>1 TB NVMe</td><td>RTX 3060</td><td>Oyun / kafe</td><td><b>27.500 TL</b></td><td><button class="btn btn-sm" data-add="14">Sepete ekle</button></td></tr>
+          <tr><td><b>K1</b> OEM Kiosk</td><td>Ryzen 5 5600G</td><td>8 GB</td><td>256 GB NVMe</td><td>Dahili</td><td>Kiosk / tabela</td><td><b>9.900 TL</b></td><td><button class="btn btn-sm" data-add="15">Sepete ekle</button></td></tr>
+          <tr><td><b>W1</b> OEM İş İstasyonu</td><td>i7-13700</td><td>32 GB</td><td>1 TB NVMe</td><td>RTX 3060</td><td>CAD / mühendislik</td><td><b>34.900 TL</b></td><td><button class="btn btn-sm" data-add="16">Sepete ekle</button></td></tr>
+        </tbody>
+      </table>
+    </div>
+  </div>
+</section>
+<section class="oem-cta">
+  <div class="wrap oem-cta-in">
+    <div><span class="kicker light"><i></i>TOPLU TEKLİF</span><h2>10+ adet mi<br>düşünüyorsun?</h2><p>İhtiyacını yaz, 24 saat içinde özel fiyat ve teslim planı gönderelim.</p></div>
+    <div class="oem-cta-actions"><a class="btn btn-cream" href="../iletisim/index.html">Teklif iste <svg class="ico " width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4.5 12h15M13.5 6l6 6-6 6"/></svg></a><a class="oem-phone" href="tel:+903125550123"><svg class="ico " width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6.4 3.6 9 3l2.2 4.6-2 1.6a12 12 0 0 0 5.6 5.6l1.6-2 4.6 2.2-.6 2.6c-.3 1.3-1.4 2.2-2.8 2.2A15.2 15.2 0 0 1 4.2 6.4c0-1.4.9-2.5 2.2-2.8Z"/></svg> 0312 555 01 23</a></div>
+  </div>
+</section>
+
+</main>
+<footer class="footer">
+  <div class="wrap footer-in">
+    <div class="footer-brand">
+      <a class="brand brand-light" href="../index.html"><span class="brand-mark">SWAG<span>/</span></span><span class="brand-sub">BİLGİSAYAR<small>Doğru bilgisayar, doğru fiyat.</small></span></a>
+      <p>Oyun, ofis ve tasarım için hazır sistemler, tek tek bileşenler ve OEM çözümler. Montajdan garantiye kadar yanındayız.</p>
+      <div class="socials">
+        <a href="#" aria-label="Instagram">IG</a><a href="#" aria-label="YouTube">YT</a><a href="#" aria-label="X">X</a><a href="#" aria-label="Discord">DC</a>
+      </div>
+    </div>
+    <div class="footer-col"><h4>Alışveriş</h4>
+      <a href="../bilgisayarlar/index.html">Bilgisayarlar</a><a href="../parcalar/index.html">Parçalar</a><a href="../sistem-topla/index.html">Sistem Topla</a><a href="../oem-sistemler/index.html">OEM Sistemler</a><a href="../kampanyalar/index.html">Kampanyalar</a>
+    </div>
+    <div class="footer-col"><h4>Yardım</h4>
+      <a href="../iletisim/index.html">İletişim</a><a href="../iletisim/index.html#sss">Sık sorulan sorular</a><a href="../iletisim/index.html">Kargo ve teslimat</a><a href="../iletisim/index.html">İade ve garanti</a><a href="../iletisim/index.html">Taksit seçenekleri</a>
+    </div>
+    <div class="footer-col"><h4>İletişim</h4>
+      <p><svg class="ico " width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 21s7-6.1 7-11a7 7 0 1 0-14 0c0 4.9 7 11 7 11Z"/><circle cx="12" cy="10" r="2.6"/></svg> Kızılay Mah. Atatürk Bul. No: 42<br>Çankaya / Ankara</p>
+      <p><svg class="ico " width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6.4 3.6 9 3l2.2 4.6-2 1.6a12 12 0 0 0 5.6 5.6l1.6-2 4.6 2.2-.6 2.6c-.3 1.3-1.4 2.2-2.8 2.2A15.2 15.2 0 0 1 4.2 6.4c0-1.4.9-2.5 2.2-2.8Z"/></svg> 0312 555 01 23</p>
+      <p><svg class="ico " width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="1.6"/><path d="m3.6 6 8.4 6.6L20.4 6"/></svg> destek@swagbilgisayar.com</p>
+      <p><svg class="ico " width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="8.6"/><path d="M12 7.2V12l3.2 2"/></svg> Hafta içi 09.00 – 19.00<br>Cumartesi 10.00 – 17.00</p>
+    </div>
+  </div>
+  <div class="wrap footer-bottom">
+    <span>© 2026 SWAG Bilgisayar. Tüm hakları saklıdır.</span>
+    <div class="pay"><span>VISA</span><span>MASTERCARD</span><span>TROY</span><span>HAVALE</span></div>
+    <span class="demo-note">Demo proje · gerçek ödeme alınmaz</span>
+  </div>
+</footer>
+<div class="overlay" id="overlay"></div>
+
+<aside class="cart-drawer" id="cartDrawer" aria-label="Sepet" aria-hidden="true">
+  <div class="cart-head"><div><span class="kicker light"><i></i>SEPETİN</span><h3>Seçtiklerin</h3></div><button class="icon-x" id="cartClose" aria-label="Sepeti kapat"><svg class="ico " width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 6l12 12M18 6 6 18"/></svg></button></div>
+  <div class="cart-body" id="cartItems"></div>
+  <div class="cart-foot">
+    <div class="cart-sum"><span>Ara toplam</span><b id="cartTotal">0 TL</b></div>
+    <p class="cart-note"><svg class="ico " width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2.8 6.2h10.6v9.6H2.8zM13.4 9.4h4l3 3.2v3.2h-7z"/><circle cx="6.6" cy="18" r="1.6"/><circle cx="17.4" cy="18" r="1.6"/></svg> 1.500 TL üzeri siparişlerde kargo ücretsiz.</p>
+    <button class="btn btn-red btn-block" id="checkoutBtn">Siparişi tamamla <svg class="ico " width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4.5 12h15M13.5 6l6 6-6 6"/></svg></button>
+    <button class="cart-continue" id="cartContinue">Alışverişe devam et</button>
+  </div>
+</aside>
+
+<div class="modal" id="loginModal" aria-hidden="true">
+  <div class="modal-box login-box" role="dialog" aria-modal="true" aria-labelledby="loginTitle">
+    <button class="icon-x modal-x" data-close="loginModal" aria-label="Kapat"><svg class="ico " width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 6l12 12M18 6 6 18"/></svg></button>
+    <span class="kicker"><i></i>SWAG HESAP</span>
+    <h3 id="loginTitle">Tekrar hoş geldin.</h3>
+    <p class="modal-sub" id="loginSub">Siparişi tamamlamak için giriş yap.</p>
+    <form id="loginForm" novalidate>
+      <label>E-posta<input type="email" id="loginEmail" placeholder="ornek@mail.com" autocomplete="email" required></label>
+      <label>Şifre<input type="password" id="loginPass" placeholder="En az 6 karakter" autocomplete="current-password" required></label>
+      <p class="form-err" id="loginErr"></p>
+      <button class="btn btn-red btn-block" type="submit">Giriş yap <svg class="ico " width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4.5 12h15M13.5 6l6 6-6 6"/></svg></button>
+    </form>
+    <p class="login-note"><svg class="ico " width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3.2 19 6v5.6c0 4.4-3 7.6-7 9.2-4-1.6-7-4.8-7-9.2V6l7-2.8Z"/><path d="m8.8 12.2 2.2 2.2 4.4-4.6"/></svg> Demo hesap: bilgiler yalnızca bu tarayıcıda saklanır, sunucuya gönderilmez.</p>
+  </div>
+</div>
+
+<div class="modal" id="quickModal" aria-hidden="true">
+  <div class="modal-box qv-box" role="dialog" aria-modal="true" aria-label="Ürün detayı">
+    <button class="icon-x modal-x" data-close="quickModal" aria-label="Kapat"><svg class="ico " width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 6l12 12M18 6 6 18"/></svg></button>
+    <div id="qvContent"></div>
+  </div>
+</div>
+
+<div class="assistant" id="assistant">
+  <button class="chat-fab" id="chatFab" aria-label="SWAG Asistanı aç" aria-expanded="false"><svg class="ico " width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 5.5h16v10.4H9.2L4 20V5.5Z"/><path d="M8 9.4h8M8 12.6h5"/></svg><span class="fab-dot"></span></button>
+  <section class="chat-panel" id="chatPanel" aria-label="SWAG Asistan" aria-hidden="true">
+    <div class="chat-head">
+      <div class="chat-ava">S</div>
+      <div><b>SWAG Asistan</b><small>Sistem önerisi · kurulum · sorun giderme</small></div>
+      <button class="icon-x" id="chatClose" aria-label="Asistanı kapat"><svg class="ico " width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 6l12 12M18 6 6 18"/></svg></button>
+    </div>
+    <div class="chat-log" id="chatLog"></div>
+    <div class="chat-quick" id="chatQuick">
+      <button>Oyun için 40.000 TL</button><button>Bilgisayarım yavaşladı</button><button>Parça uyumluluğu</button><button>Kargo ve garanti</button>
+    </div>
+    <form class="chat-form" id="chatForm">
+      <input id="chatInput" placeholder="Sorunu yaz…" autocomplete="off" aria-label="Asistana mesaj">
+      <button type="submit" aria-label="Gönder"><svg class="ico " width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4.5 12h15M13.5 6l6 6-6 6"/></svg></button>
+    </form>
+  </section>
+</div>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+<button class="to-top" id="toTop" aria-label="Yukarı çık"><svg class="ico " width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4.5 12h15M13.5 6l6 6-6 6"/></svg></button>
+<script src="../js/data.js" defer></script>
+<script src="../js/app.js" defer></script>
+</body>
+</html>
